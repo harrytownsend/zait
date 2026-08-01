@@ -1,0 +1,5 @@
+class Tool:
+
+    name: str
+
+    
