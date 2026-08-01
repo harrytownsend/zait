@@ -1,4 +1,4 @@
-from zait.header import Header
+from .header import Header
 
 from typing import Callable
 

@@ -1,6 +1,6 @@
 from .header.header import Header
-from message import Message
-from zait.tool import Tool
+from .message.message import Message
+from .tool import Tool
 
 from typing import List, Dict
 
