@@ -8,16 +8,16 @@ class Conversation:
     
     system_messages: List[Message]
     headers: Dict[str, Header]
-    headers_cache: Dict[str, str]
+    _headers_cache: Dict[str, str]
     tools: Dict[str, Tool]
     messages: List[Message]
 
     def clear_headers_cache(self) -> None:
-        self.headers_cache.clear()
-    
+        self._headers_cache.clear()
+
     def clear_messages(
         self,
-        clear_headers: bool = True,    
+        clear_headers: bool = True,
     ) -> None:
         self.messages.clear()
 
