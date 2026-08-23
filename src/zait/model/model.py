@@ -1,15 +1,19 @@
 from abc import ABC, abstractmethod
 
 from ..message.message import Message
-from ..response import Response
+from ..response.response_async import ResponseAsync
+from ..response.response_sync import ResponseSync
 
 class Model(ABC):
 
     @abstractmethod
-    def send(
-        self,
+    def send_async(
         message: Message,
-        append_request_to_conversation: bool = True,
-        append_response_to_conversation: bool = True,
-    ) -> Response:
+    ) -> ResponseAsync:
+        pass
+
+    @abstractmethod
+    def send_sync(
+        message: Message,
+    ) -> ResponseSync:
         pass

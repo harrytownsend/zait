@@ -2,7 +2,7 @@ from .header import Header
 
 from typing import Callable
 
-class FunctionHeader(Header):
+class HeaderFunction(Header):
     
     _function: Callable[[], str]
 
